@@ -1,0 +1,171 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\CODE PROGRAM SOFTWARE\\UDEMY\\CodePulse\\API\\CodePulseAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{235C80A3-C089-49DA-9D11-D8784EDC5F43}|CodePulseAPI.csproj|e:\\code program software\\udemy\\codepulse\\api\\codepulseapi\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{235C80A3-C089-49DA-9D11-D8784EDC5F43}|CodePulseAPI.csproj|solutionrelative:controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{235C80A3-C089-49DA-9D11-D8784EDC5F43}|CodePulseAPI.csproj|e:\\code program software\\udemy\\codepulse\\api\\codepulseapi\\repositories\\implementation\\categoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{235C80A3-C089-49DA-9D11-D8784EDC5F43}|CodePulseAPI.csproj|solutionrelative:repositories\\implementation\\categoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{235C80A3-C089-49DA-9D11-D8784EDC5F43}|CodePulseAPI.csproj|e:\\code program software\\udemy\\codepulse\\api\\codepulseapi\\repositories\\interface\\icategoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{235C80A3-C089-49DA-9D11-D8784EDC5F43}|CodePulseAPI.csproj|solutionrelative:repositories\\interface\\icategoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{235C80A3-C089-49DA-9D11-D8784EDC5F43}|CodePulseAPI.csproj|e:\\code program software\\udemy\\codepulse\\api\\codepulseapi\\controllers\\blogpostscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{235C80A3-C089-49DA-9D11-D8784EDC5F43}|CodePulseAPI.csproj|solutionrelative:controllers\\blogpostscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{235C80A3-C089-49DA-9D11-D8784EDC5F43}|CodePulseAPI.csproj|e:\\code program software\\udemy\\codepulse\\api\\codepulseapi\\data\\authdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{235C80A3-C089-49DA-9D11-D8784EDC5F43}|CodePulseAPI.csproj|solutionrelative:data\\authdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{235C80A3-C089-49DA-9D11-D8784EDC5F43}|CodePulseAPI.csproj|e:\\code program software\\udemy\\codepulse\\api\\codepulseapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{235C80A3-C089-49DA-9D11-D8784EDC5F43}|CodePulseAPI.csproj|solutionrelative:controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{235C80A3-C089-49DA-9D11-D8784EDC5F43}|CodePulseAPI.csproj|e:\\code program software\\udemy\\codepulse\\api\\codepulseapi\\repositories\\implementation\\tokenrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{235C80A3-C089-49DA-9D11-D8784EDC5F43}|CodePulseAPI.csproj|solutionrelative:repositories\\implementation\\tokenrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{235C80A3-C089-49DA-9D11-D8784EDC5F43}|CodePulseAPI.csproj|e:\\code program software\\udemy\\codepulse\\api\\codepulseapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{235C80A3-C089-49DA-9D11-D8784EDC5F43}|CodePulseAPI.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 159,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CategoryRepository.cs",
+              "DocumentMoniker": "E:\\CODE PROGRAM SOFTWARE\\UDEMY\\CodePulse\\API\\CodePulseAPI\\Repositories\\Implementation\\CategoryRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\Implementation\\CategoryRepository.cs",
+              "ToolTip": "E:\\CODE PROGRAM SOFTWARE\\UDEMY\\CodePulse\\API\\CodePulseAPI\\Repositories\\Implementation\\CategoryRepository.cs",
+              "RelativeToolTip": "Repositories\\Implementation\\CategoryRepository.cs",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAmwGoAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-07T21:02:32.383Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ICategoryRepository.cs",
+              "DocumentMoniker": "E:\\CODE PROGRAM SOFTWARE\\UDEMY\\CodePulse\\API\\CodePulseAPI\\Repositories\\Interface\\ICategoryRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\Interface\\ICategoryRepository.cs",
+              "ToolTip": "E:\\CODE PROGRAM SOFTWARE\\UDEMY\\CodePulse\\API\\CodePulseAPI\\Repositories\\Interface\\ICategoryRepository.cs",
+              "RelativeToolTip": "Repositories\\Interface\\ICategoryRepository.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwBMAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-07T21:02:05.618Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AuthDbContext.cs",
+              "DocumentMoniker": "E:\\CODE PROGRAM SOFTWARE\\UDEMY\\CodePulse\\API\\CodePulseAPI\\Data\\AuthDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\AuthDbContext.cs",
+              "ToolTip": "E:\\CODE PROGRAM SOFTWARE\\UDEMY\\CodePulse\\API\\CodePulseAPI\\Data\\AuthDbContext.cs",
+              "RelativeToolTip": "Data\\AuthDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-03T02:14:44.273Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BlogPostsController.cs",
+              "DocumentMoniker": "E:\\CODE PROGRAM SOFTWARE\\UDEMY\\CodePulse\\API\\CodePulseAPI\\Controllers\\BlogPostsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\BlogPostsController.cs",
+              "ToolTip": "E:\\CODE PROGRAM SOFTWARE\\UDEMY\\CodePulse\\API\\CodePulseAPI\\Controllers\\BlogPostsController.cs",
+              "RelativeToolTip": "Controllers\\BlogPostsController.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAAAABAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-03T02:22:00.729Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CategoriesController.cs",
+              "DocumentMoniker": "E:\\CODE PROGRAM SOFTWARE\\UDEMY\\CodePulse\\API\\CodePulseAPI\\Controllers\\CategoriesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CategoriesController.cs",
+              "ToolTip": "E:\\CODE PROGRAM SOFTWARE\\UDEMY\\CodePulse\\API\\CodePulseAPI\\Controllers\\CategoriesController.cs",
+              "RelativeToolTip": "Controllers\\CategoriesController.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAsAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-03T02:14:13.782Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "E:\\CODE PROGRAM SOFTWARE\\UDEMY\\CodePulse\\API\\CodePulseAPI\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AuthController.cs",
+              "ToolTip": "E:\\CODE PROGRAM SOFTWARE\\UDEMY\\CodePulse\\API\\CodePulseAPI\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Controllers\\AuthController.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAAACYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-02T21:41:37.882Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\CODE PROGRAM SOFTWARE\\UDEMY\\CodePulse\\API\\CodePulseAPI\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "E:\\CODE PROGRAM SOFTWARE\\UDEMY\\CodePulse\\API\\CodePulseAPI\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAAACMAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-02T21:40:43.388Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TokenRepository.cs",
+              "DocumentMoniker": "E:\\CODE PROGRAM SOFTWARE\\UDEMY\\CodePulse\\API\\CodePulseAPI\\Repositories\\Implementation\\TokenRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\Implementation\\TokenRepository.cs",
+              "ToolTip": "E:\\CODE PROGRAM SOFTWARE\\UDEMY\\CodePulse\\API\\CodePulseAPI\\Repositories\\Implementation\\TokenRepository.cs",
+              "RelativeToolTip": "Repositories\\Implementation\\TokenRepository.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAqwC4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-01-02T21:32:51.591Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 85,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
